@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import api from '../axios'; // Importa o axios que configuramos acima
+import api from '../axios'; // Importa o axios
 
 export const useAuthStore = defineStore('auth', {
     state: () => ({

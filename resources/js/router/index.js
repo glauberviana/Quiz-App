@@ -2,7 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router';
 import Home from '../components/Home.vue';
 import Login from '../components/Login.vue';
 import Register from '../components/Register.vue';
-import Quiz from '../components/Quiz.vue'; // <--- Importe isso no topo
+import Quiz from '../components/Quiz.vue'; 
 import { useAuthStore } from '../stores/auth';
 
 const routes = [
